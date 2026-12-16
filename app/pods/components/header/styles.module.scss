@@ -79,7 +79,7 @@
     }
   }
 
-  &.is-visible {
+  :global(body.bt-is-collapsed) & {
     opacity: 1;
     pointer-events: all;
   }

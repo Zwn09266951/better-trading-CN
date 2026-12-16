@@ -27,6 +27,7 @@ body.bt-body {
 
     #better-trading-container {
       right: #{-1 * $extension-width};
+      overflow: visible;
     }
   }
 }
